@@ -1,0 +1,29 @@
+{
+  "name": "web-technology",
+  "version": "1.0.0",
+  "description": "Web Technology Laboratory assignments",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vino2001-hub/WEB_TECHNOLOGY.git"
+  },
+  "keywords": [
+    "web",
+    "technology",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Vino2001-hub/WEB_TECHNOLOGY/issues"
+  },
+  "homepage": "https://github.com/Vino2001-hub/WEB_TECHNOLOGY#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
